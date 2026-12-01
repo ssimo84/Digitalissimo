@@ -2,8 +2,8 @@ import numpy as np, math, sys, os
 N=int(sys.argv[1]); OUTD=sys.argv[2]
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
 S=2; W,H=1080*S,1920*S
-COLORS={'cyan':(110,234,255),'green':(130,226,140),'orange':(255,160,90),'purple':(204,160,255),'pink':(255,176,220),'yellow':(255,226,80),'red':(255,96,96)}
-CMAP={1:'cyan',2:'green',3:'pink',4:'purple',5:'orange',6:'yellow',7:'cyan',8:'green',9:'pink',10:'purple',11:'orange',12:'yellow',13:'cyan',14:'green',15:'pink',16:'purple',17:'orange',18:'yellow',19:'cyan',20:'green',21:'pink',22:'purple',23:'orange',24:'yellow',25:'red'}
+COLORS={'cyan':(112,238,252),'green':(148,238,166),'orange':(252,166,100),'purple':(224,188,252),'pink':(252,176,232),'yellow':(252,236,74)}
+CMAP={1:'cyan',2:'green',3:'pink',4:'purple',5:'orange',6:'yellow',7:'cyan',8:'green',9:'pink',10:'purple',11:'orange',12:'yellow',13:'cyan',14:'green',15:'pink',16:'purple',17:'orange',18:'yellow',19:'cyan',20:'green',21:'pink',22:'purple',23:'orange',24:'yellow'}
 DOORC=COLORS[CMAP[N]]
 BANG='fonts/Bangers-Regular.ttf'
 INK=(52,40,44,255)
